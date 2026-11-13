@@ -1,0 +1,149 @@
+{
+  "generator": "rsa.ingest.synthetic_records",
+  "seed": 20260101,
+  "reference_date": "2026-03-02",
+  "synthetic": true,
+  "disclaimer": "Every record is generated. No real person, order, address or payment is represented. Identifiers use a SYN- prefix and emails use the reserved .invalid TLD.",
+  "counts": {
+    "products": 18,
+    "customers": 24,
+    "orders": 80,
+    "order_items": 118,
+    "returns": 5,
+    "anchor_orders": 12
+  },
+  "anchors": [
+    {
+      "order_id": "SYN-ORD-100001",
+      "sku": "SYN-SKU-4001",
+      "days_since_delivery": 22,
+      "status": "delivered",
+      "final_sale": false,
+      "gift": false,
+      "condition_reported": "as_described",
+      "packaging_opened": false,
+      "expectation": "Electronics, 22 days after delivery: outside the 15-day window. Warranty path."
+    },
+    {
+      "order_id": "SYN-ORD-100002",
+      "sku": "SYN-SKU-4004",
+      "days_since_delivery": 9,
+      "status": "delivered",
+      "final_sale": false,
+      "gift": false,
+      "condition_reported": "as_described",
+      "packaging_opened": true,
+      "expectation": "Electronics, 9 days, seal broken: inside window, 15% restocking fee."
+    },
+    {
+      "order_id": "SYN-ORD-100003",
+      "sku": "SYN-SKU-2001",
+      "days_since_delivery": 41,
+      "status": "delivered",
+      "final_sale": false,
+      "gift": false,
+      "condition_reported": "as_described",
+      "packaging_opened": false,
+      "expectation": "Apparel, 41 days: inside the 60-day window, no fee."
+    },
+    {
+      "order_id": "SYN-ORD-100004",
+      "sku": "SYN-SKU-1002",
+      "days_since_delivery": 35,
+      "status": "delivered",
+      "final_sale": false,
+      "gift": false,
+      "condition_reported": "as_described",
+      "packaging_opened": false,
+      "expectation": "Outdoor gear, 35 days: outside the 30-day window."
+    },
+    {
+      "order_id": "SYN-ORD-100005",
+      "sku": "SYN-SKU-2003",
+      "days_since_delivery": 12,
+      "status": "delivered",
+      "final_sale": true,
+      "gift": false,
+      "condition_reported": "as_described",
+      "packaging_opened": false,
+      "expectation": "Clearance item, change of mind: not returnable."
+    },
+    {
+      "order_id": "SYN-ORD-100006",
+      "sku": "SYN-SKU-2003",
+      "days_since_delivery": 48,
+      "status": "delivered",
+      "final_sale": true,
+      "gift": false,
+      "condition_reported": "arrived_damaged",
+      "packaging_opened": false,
+      "expectation": "Clearance item but damaged: returnable under the 90-day defect clause."
+    },
+    {
+      "order_id": "SYN-ORD-100007",
+      "sku": "SYN-SKU-6001",
+      "days_since_delivery": 4,
+      "status": "delivered",
+      "final_sale": false,
+      "gift": false,
+      "condition_reported": "as_described",
+      "packaging_opened": false,
+      "expectation": "Consumable: never returnable, even on day 4."
+    },
+    {
+      "order_id": "SYN-ORD-100008",
+      "sku": "SYN-SKU-3001",
+      "days_since_delivery": 20,
+      "status": "delivered",
+      "final_sale": false,
+      "gift": true,
+      "condition_reported": "as_described",
+      "packaging_opened": false,
+      "expectation": "Gift footwear, 20 days: returnable, refunded as store credit."
+    },
+    {
+      "order_id": "SYN-ORD-100009",
+      "sku": "SYN-SKU-4003",
+      "days_since_delivery": 6,
+      "status": "delivered",
+      "final_sale": false,
+      "gift": false,
+      "condition_reported": "as_described",
+      "packaging_opened": false,
+      "expectation": "Order above $500: signature on file, identity confirmation required."
+    },
+    {
+      "order_id": "SYN-ORD-100010",
+      "sku": "SYN-SKU-1001",
+      "days_since_delivery": 3,
+      "status": "in_transit",
+      "final_sale": false,
+      "gift": false,
+      "condition_reported": "as_described",
+      "packaging_opened": false,
+      "expectation": "Not yet delivered: no return window has started."
+    },
+    {
+      "order_id": "SYN-ORD-100011",
+      "sku": "SYN-SKU-1003",
+      "days_since_delivery": 14,
+      "status": "delivered",
+      "final_sale": false,
+      "gift": false,
+      "condition_reported": "as_described",
+      "packaging_opened": false,
+      "expectation": "Two prior returns on the order: escalation trigger."
+    },
+    {
+      "order_id": "SYN-ORD-100012",
+      "sku": "SYN-SKU-7001",
+      "days_since_delivery": 5,
+      "status": "delivered",
+      "final_sale": false,
+      "gift": false,
+      "condition_reported": "as_described",
+      "packaging_opened": false,
+      "expectation": "Gift card: not returnable."
+    }
+  ]
+}

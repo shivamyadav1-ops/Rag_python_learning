@@ -1,0 +1,20 @@
+{
+  "c771f86b71ebb01cedb697e6177d02e6bbd6a121487f5bc8493c7f7669d0de13:rag_figures": {
+    "secure_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg",
+    "public_id": "rag_figures/fig_c771f86b71eb",
+    "version": 1792064925,
+    "format": "jpg"
+  },
+  "6a7c17d498360f4fba3244c1976fb717026ee6a30f7a2eca9044d0540bfffc5f:rag_figures": {
+    "secure_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064978/rag_figures/fig_6a7c17d49836.png",
+    "public_id": "rag_figures/fig_6a7c17d49836",
+    "version": 1792064978,
+    "format": "png"
+  },
+  "eca1fead83f6e2da7859eaeda445b18fae242e12b49bc537869e62f0cf713f24:rag_figures": {
+    "secure_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064980/rag_figures/fig_eca1fead83f6.jpg",
+    "public_id": "rag_figures/fig_eca1fead83f6",
+    "version": 1792064980,
+    "format": "jpg"
+  }
+}

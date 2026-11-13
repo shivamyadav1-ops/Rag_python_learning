@@ -1,0 +1,475 @@
+{
+  "total_chunks": 38,
+  "generated_at": "2026-10-15T11:54:46.939991+00:00",
+  "sources": [
+    "01_embeddings_and_vector_search.txt",
+    "02_chunking_strategies.txt",
+    "03_rag_evaluation_metrics.txt",
+    "2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg",
+    "6rA7i992VgjsFk03ypvvh80wJeNdkXg0vllvo4dZnMta6bYuKSTL0SnUBlccmz40nRWzkTwE6n5LNexhmty9oFoNhLYrV7SP6s0KZpyuwk2h1bEhAwyHG_m4Vypt6Q-uJPsrvN0oAlqAbZVuwul-CUH12wiAm-KdNcVPvjyz6IcWtuxT6PX65mZRKh1dI4mO.jpeg"
+  ],
+  "content_types": [
+    "flowchart",
+    "text"
+  ],
+  "chunks": [
+    {
+      "id": "chunk_0000",
+      "content": "Welcome everyone. In this lecture we are going to talk about embeddings and vector search, the foundation of every retrieval system you will build in this course. Let's start with the basic problem. Computers cannot compare the meaning of two sentences directly. They can only compare numbers. So we need a way to turn text into numbers that capture meaning. That is exactly what an embedding is. An",
+      "metadata": {
+        "source": "01_embeddings_and_vector_search.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/01_embeddings_and_vector_search.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 399
+    },
+    {
+      "id": "chunk_0001",
+      "content": "meaning. That is exactly what an embedding is. An embedding is a list of floating point numbers, a vector, that represents the meaning of a piece of text. Texts with similar meaning end up with vectors that are close to each other in this space. For example, the sentences \"how do I reset my password\" and \"I forgot my login credentials\" share almost no words, but a good embedding model places them",
+      "metadata": {
+        "source": "01_embeddings_and_vector_search.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/01_embeddings_and_vector_search.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 399
+    },
+    {
+      "id": "chunk_0002",
+      "content": "no words, but a good embedding model places them very close together. This is why embeddings beat plain keyword search for many questions. The number of values in the vector is called the dimension. OpenAI's text-embedding-3-small produces vectors with 1536 dimensions by default, while text-embedding-3-large produces 3072 dimensions. Larger dimensions can capture more nuance, but they cost more",
+      "metadata": {
+        "source": "01_embeddings_and_vector_search.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/01_embeddings_and_vector_search.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 397
+    },
+    {
+      "id": "chunk_0003",
+      "content": "can capture more nuance, but they cost more to store and to search. How do we measure closeness? The most common measure is cosine similarity. It looks at the angle between two vectors and ignores their length. A score of 1 means the vectors point in the same direction, 0 means they are unrelated, and negative values point in opposite directions. Other measures include dot product and Euclidean",
+      "metadata": {
+        "source": "01_embeddings_and_vector_search.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/01_embeddings_and_vector_search.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 397
+    },
+    {
+      "id": "chunk_0004",
+      "content": "Other measures include dot product and Euclidean distance, also called L2 distance. If your vectors are normalized to length one, then dot product and cosine similarity give identical rankings. Now, once we have thousands or millions of vectors, comparing a query against every single one becomes slow. This brute force approach is called exact search, and it does not scale well. This is where a",
+      "metadata": {
+        "source": "01_embeddings_and_vector_search.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/01_embeddings_and_vector_search.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 396
+    },
+    {
+      "id": "chunk_0005",
+      "content": "and it does not scale well. This is where a vector database comes in. A vector database stores embeddings along with the original text and metadata, and it builds an index so that it can find the nearest neighbors quickly. Most vector databases use approximate nearest neighbor search. They trade a tiny amount of accuracy for a huge gain in speed. A very popular index type is HNSW, which stands",
+      "metadata": {
+        "source": "01_embeddings_and_vector_search.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/01_embeddings_and_vector_search.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 396
+    },
+    {
+      "id": "chunk_0006",
+      "content": "A very popular index type is HNSW, which stands for Hierarchical Navigable Small World. It builds a layered graph where the top layers allow long jumps and the bottom layers allow precise local search. ChromaDB is the vector database we will use in this course. It is open source, runs locally with no server needed, and uses an HNSW index under the hood. It is perfect for learning and prototyping.",
+      "metadata": {
+        "source": "01_embeddings_and_vector_search.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/01_embeddings_and_vector_search.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 399
+    },
+    {
+      "id": "chunk_0007",
+      "content": "hood. It is perfect for learning and prototyping. One detail that surprises many people: by default, Chroma uses squared L2 distance, not cosine similarity. If you want cosine, you must set it explicitly when you create the collection. Forgetting this is a common source of confusing retrieval results. Let's talk about the query flow. When a user asks a question, we embed the question with the",
+      "metadata": {
+        "source": "01_embeddings_and_vector_search.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/01_embeddings_and_vector_search.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 395
+    },
+    {
+      "id": "chunk_0008",
+      "content": "asks a question, we embed the question with the same model that we used for the documents. This is critical. If you embed documents with one model and queries with another, the vectors live in different spaces and the similarity scores are meaningless. Then the database returns the top k closest chunks. The parameter k controls how many results come back. A small k risks missing the answer, while",
+      "metadata": {
+        "source": "01_embeddings_and_vector_search.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/01_embeddings_and_vector_search.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 399
+    },
+    {
+      "id": "chunk_0009",
+      "content": "back. A small k risks missing the answer, while a large k adds noise and increases the cost of the generation step. To summarize: an embedding turns text into a vector, a vector database indexes those vectors, and retrieval means finding the nearest vectors to the query vector. In the next lecture we will look at how to split documents into chunks before embedding them.",
+      "metadata": {
+        "source": "01_embeddings_and_vector_search.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/01_embeddings_and_vector_search.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 372
+    },
+    {
+      "id": "chunk_0010",
+      "content": "In this lecture we cover chunking, which is how we split long documents into smaller pieces before embedding them. Chunking looks simple, but it has a huge effect on retrieval quality. Why do we chunk at all? There are two reasons. First, embedding models have a maximum input length, so very long documents cannot be embedded in one piece. Second, even if they could, one vector for a whole document",
+      "metadata": {
+        "source": "02_chunking_strategies.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/02_chunking_strategies.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 400
+    },
+    {
+      "id": "chunk_0011",
+      "content": "if they could, one vector for a whole document would blur together many different topics. A good chunk contains one coherent idea. When the query matches that idea, the chunk's vector is close to the query vector and retrieval works well. Now let's talk about the two main parameters: chunk size and chunk overlap. Chunk size is the maximum length of each chunk. In LangChain's text splitters, chunk",
+      "metadata": {
+        "source": "02_chunking_strategies.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/02_chunking_strategies.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 399
+    },
+    {
+      "id": "chunk_0012",
+      "content": "each chunk. In LangChain's text splitters, chunk size is measured in characters by default, not tokens. Small chunks are precise. They match narrow questions well. But they can lose surrounding context, so the retrieved text may not contain enough information to answer fully. Large chunks keep more context, but they dilute the signal. A chunk that talks about five topics has a vector that is only",
+      "metadata": {
+        "source": "02_chunking_strategies.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/02_chunking_strategies.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 399
+    },
+    {
+      "id": "chunk_0013",
+      "content": "talks about five topics has a vector that is only loosely related to any single one of them, and it also pushes more irrelevant text into the generator's prompt. Chunk overlap is the number of characters shared between neighboring chunks. Overlap protects against the case where an important sentence is cut in half exactly at a boundary. With overlap, the end of one chunk is repeated at the start",
+      "metadata": {
+        "source": "02_chunking_strategies.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/02_chunking_strategies.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 398
+    },
+    {
+      "id": "chunk_0014",
+      "content": "the end of one chunk is repeated at the start of the next. A common starting point is a chunk size between 500 and 1000 characters with an overlap of 10 to 20 percent. In the demo project we will use a chunk size of 750 and an overlap of 100. There is no universal best setting. The right values depend on your documents and your questions. That is exactly why we build an evaluation suite, so that",
+      "metadata": {
+        "source": "02_chunking_strategies.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/02_chunking_strategies.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 398
+    },
+    {
+      "id": "chunk_0015",
+      "content": "exactly why we build an evaluation suite, so that we can measure the effect of changing these numbers instead of guessing. Let's look at the splitter we will use: the RecursiveCharacterTextSplitter from LangChain. It tries to split on a list of separators in order of priority. First it tries double newlines, which usually mark paragraphs. If chunks are still too big, it falls back to single",
+      "metadata": {
+        "source": "02_chunking_strategies.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/02_chunking_strategies.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 393
+    },
+    {
+      "id": "chunk_0016",
+      "content": "chunks are still too big, it falls back to single newlines, then spaces, and finally individual characters. The idea is to keep paragraphs together when possible, then sentences, then words. This keeps chunks semantically tidy without any extra work from you. There are fancier methods too. Semantic chunking uses embeddings to detect where the topic changes and splits at those points. It can",
+      "metadata": {
+        "source": "02_chunking_strategies.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/02_chunking_strategies.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 393
+    },
+    {
+      "id": "chunk_0017",
+      "content": "topic changes and splits at those points. It can produce better chunks, but it is slower and costs more, because you must embed the text during the splitting process. Another important practice is attaching metadata to every chunk, for example the source file name. When something goes wrong in retrieval, metadata lets you trace a bad chunk back to the document it came from. Remember also that",
+      "metadata": {
+        "source": "02_chunking_strategies.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/02_chunking_strategies.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 395
+    },
+    {
+      "id": "chunk_0018",
+      "content": "to the document it came from. Remember also that transcripts need cleaning before chunking. Timestamps and filler artifacts add noise to the text and hurt embedding quality, so we strip them first. To recap: chunking trades precision against context, overlap prevents boundary loss, and the recursive splitter is a solid default. Next, we will talk about how to evaluate all of this.",
+      "metadata": {
+        "source": "02_chunking_strategies.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/02_chunking_strategies.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 383
+    },
+    {
+      "id": "chunk_0019",
+      "content": "Today's lecture is about evaluating RAG systems. The key idea is component-level evaluation: we test the retriever and the generator separately, instead of only judging the final answer. Why separate them? Imagine the final answer is wrong. Was the retriever unable to find the right information, or did the generator ignore good information it was given? If you only look at the final answer, you",
+      "metadata": {
+        "source": "03_rag_evaluation_metrics.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/03_rag_evaluation_metrics.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 397
+    },
+    {
+      "id": "chunk_0020",
+      "content": "given? If you only look at the final answer, you cannot tell. Component-level testing tells you exactly where to fix things. Let's start with the retriever. Early approaches used a mapping from each question to the ID of the correct document. The problem is that this is brittle. If you change your chunk size, the chunks change, the IDs no longer match, and your test dataset becomes useless. A",
+      "metadata": {
+        "source": "03_rag_evaluation_metrics.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/03_rag_evaluation_metrics.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 395
+    },
+    {
+      "id": "chunk_0021",
+      "content": "match, and your test dataset becomes useless. A more robust approach is a golden dataset made of questions and ideal answers. A golden is a trusted reference: a question, plus the answer we would expect from a perfect system. Because goldens do not depend on chunk IDs, you can reuse them across every experiment. With goldens, we can use LLM-as-a-judge metrics. This means a strong language model",
+      "metadata": {
+        "source": "03_rag_evaluation_metrics.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/03_rag_evaluation_metrics.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 397
+    },
+    {
+      "id": "chunk_0022",
+      "content": "metrics. This means a strong language model reads the retrieved text and scores it against the ideal answer. Let's look at the two main retriever metrics. The first is Contextual Recall. It asks: does the retrieved context contain all the information needed to produce the ideal answer? The judge breaks the ideal answer into individual claims and checks whether each claim can be supported by the",
+      "metadata": {
+        "source": "03_rag_evaluation_metrics.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/03_rag_evaluation_metrics.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 397
+    },
+    {
+      "id": "chunk_0023",
+      "content": "checks whether each claim can be supported by the retrieved context. The score is the fraction of claims that are supported. The second is Contextual Precision. It asks: are the relevant chunks ranked above the irrelevant ones? This metric is rank aware. If the useful chunk appears first, the score is high. If the same useful chunk is buried at position five below four irrelevant ones, the score",
+      "metadata": {
+        "source": "03_rag_evaluation_metrics.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/03_rag_evaluation_metrics.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 398
+    },
+    {
+      "id": "chunk_0024",
+      "content": "five below four irrelevant ones, the score drops. Why does ranking matter? Because generators pay more attention to the context placed early in the prompt, and because many systems only keep the top few results. A retriever that finds the right chunk but ranks it last is still a weak retriever. In DeepEval, each test is represented by an LLMTestCase. For retriever evaluation we fill in the input,",
+      "metadata": {
+        "source": "03_rag_evaluation_metrics.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/03_rag_evaluation_metrics.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 399
+    },
+    {
+      "id": "chunk_0025",
+      "content": "For retriever evaluation we fill in the input, which is the question, the expected output, which is the ideal answer, and the retrieval context, which is the list of chunks our retriever returned. Then we call the evaluate function with a list of test cases and a list of metrics. Each metric has a threshold, with a default of 0.5. A test case passes a metric only if its score is at or above the",
+      "metadata": {
+        "source": "03_rag_evaluation_metrics.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/03_rag_evaluation_metrics.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 397
+    },
+    {
+      "id": "chunk_0026",
+      "content": "a metric only if its score is at or above the threshold. For the generator, we add the actual output, which is the answer our model produced. Typical generator metrics are Faithfulness, which checks that the answer does not contradict or invent facts beyond the context, and Answer Relevancy, which checks that the answer actually addresses the question. Now the optimization loop. Once you have a",
+      "metadata": {
+        "source": "03_rag_evaluation_metrics.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/03_rag_evaluation_metrics.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 397
+    },
+    {
+      "id": "chunk_0027",
+      "content": "Now the optimization loop. Once you have a baseline score, change one thing at a time. First, try different chunk sizes. Second, add a cross-encoder re-ranker: retrieve more candidates, such as the top 20, then re-score each one against the question with a cross-encoder and keep only the best few. Third, try a stronger embedding model such as text-embedding-3-large. Always re-run the same goldens",
+      "metadata": {
+        "source": "03_rag_evaluation_metrics.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/03_rag_evaluation_metrics.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 399
+    },
+    {
+      "id": "chunk_0028",
+      "content": "Always re-run the same goldens after each change and compare the scores. If Contextual Recall rises but Contextual Precision falls, you are retrieving more of the right information but ranking it poorly, which is exactly the situation a re-ranker is designed to fix. One last tip: keep your golden dataset small but high quality at first, maybe twenty to fifty questions. Judge metrics call an LLM",
+      "metadata": {
+        "source": "03_rag_evaluation_metrics.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/03_rag_evaluation_metrics.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 397
+    },
+    {
+      "id": "chunk_0029",
+      "content": "to fifty questions. Judge metrics call an LLM many times, so they cost money and time. This last line is a bonus timestamp in hours format, used only to test that our ingestion code strips long timestamps correctly. That is the end of the lecture.",
+      "metadata": {
+        "source": "03_rag_evaluation_metrics.txt",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/transcript/03_rag_evaluation_metrics.txt",
+        "doc_type": "transcript",
+        "content_type": "text"
+      },
+      "character_count": 247
+    },
+    {
+      "id": "chunk_0030",
+      "content": "![Visual Figure / Flowchart: 2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg](https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg)\n\n**Image CDN Link**: https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg\n\n### Visual Figure / Flowchart Description (2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg):\nThe image depicts a flowchart illustrating the process of handling an HTTP request. The flowchart consists of five rectangular boxes, each representing a step in the process.\n\n**Step 1: HTTP Request**\nThe flowchart begins with an HTTP request, which is represented by a box labeled \"HTTP Request.\" This is the starting point of the process.",
+      "metadata": {
+        "source": "2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/uploads/2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg",
+        "doc_type": "image",
+        "content_type": "flowchart",
+        "extraction_method": "vision_llm",
+        "width": 418,
+        "height": 720,
+        "image_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg",
+        "cloudinary_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg"
+      },
+      "character_count": 1024
+    },
+    {
+      "id": "chunk_0031",
+      "content": "![Visual Figure / Flowchart: 2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg](https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg)\n\n**Image CDN Link**: https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg\n\n**Step 2: Validation**\nThe next step is validation, which is represented by a box labeled \"Validation.\" This step involves checking the request to ensure it meets certain criteria or standards.\n\n**Step 3: Business Logic**\nIf the request passes validation, it proceeds to the business logic step, represented by a box labeled \"Business Logic.\" This step involves applying specific rules or algorithms to process the request.\n\n**Step 4: Serialization**\nAfter the business logic step, the request is serialized, which is represented by a box labeled \"Serialization.\" This step involves converting the request data into a format that can be easily stored or transmitted.",
+      "metadata": {
+        "source": "2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/uploads/2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg",
+        "doc_type": "image",
+        "content_type": "flowchart",
+        "extraction_method": "vision_llm",
+        "width": 418,
+        "height": 720,
+        "image_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg",
+        "cloudinary_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg"
+      },
+      "character_count": 1107
+    },
+    {
+      "id": "chunk_0032",
+      "content": "![Visual Figure / Flowchart: 2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg](https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg)\n\n**Image CDN Link**: https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg\n\n**Step 5: HTTP Response**\nFinally, the serialized request is sent as an HTTP response, which is represented by a box labeled \"HTTP Response.\" This is the final step in the process.\n\n**Key Takeaways**\n\n* The flowchart illustrates the steps involved in handling an HTTP request, from validation to serialization and finally to an HTTP response.\n* Each step is represented by a rectangular box, with arrows indicating the flow of the process.\n* The flowchart provides a clear and concise visual representation of the HTTP request handling process.\n\n**Purpose**",
+      "metadata": {
+        "source": "2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/uploads/2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg",
+        "doc_type": "image",
+        "content_type": "flowchart",
+        "extraction_method": "vision_llm",
+        "width": 418,
+        "height": 720,
+        "image_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg",
+        "cloudinary_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg"
+      },
+      "character_count": 998
+    },
+    {
+      "id": "chunk_0033",
+      "content": "![Visual Figure / Flowchart: 2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg](https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg)\n\n**Image CDN Link**: https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg\n\n**Purpose**\n\nThe purpose of this flowchart is to provide a visual representation of the steps involved in handling an HTTP request. It can be used as a reference for developers, system administrators, or anyone who needs to understand the process of handling HTTP requests.",
+      "metadata": {
+        "source": "2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/uploads/2jedLau2BKwleTm8xs1SSe_3ra-cdea7nWxoZ2eb47YgXxConC_jokzgWeVyYLSukk1hQ9gYtCkm2DqUNxJ3A_m-w-jcdhfysW6OLtwpxsRDrJ8ACptXBtPsaQGXOfWnOiCfLQR-wcjaiLtBBbu3dnyhI8KiYWubA8C3UNX96E72Oxj5ZKvT9F-vF5VpGj8d.jpeg",
+        "doc_type": "image",
+        "content_type": "flowchart",
+        "extraction_method": "vision_llm",
+        "width": 418,
+        "height": 720,
+        "image_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg",
+        "cloudinary_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064925/rag_figures/fig_c771f86b71eb.jpg"
+      },
+      "character_count": 714
+    },
+    {
+      "id": "chunk_0034",
+      "content": "![Visual Figure / Flowchart: 6rA7i992VgjsFk03ypvvh80wJeNdkXg0vllvo4dZnMta6bYuKSTL0SnUBlccmz40nRWzkTwE6n5LNexhmty9oFoNhLYrV7SP6s0KZpyuwk2h1bEhAwyHG_m4Vypt6Q-uJPsrvN0oAlqAbZVuwul-CUH12wiAm-KdNcVPvjyz6IcWtuxT6PX65mZRKh1dI4mO.jpeg](https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064980/rag_figures/fig_eca1fead83f6.jpg)\n\n**Image CDN Link**: https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064980/rag_figures/fig_eca1fead83f6.jpg",
+      "metadata": {
+        "source": "6rA7i992VgjsFk03ypvvh80wJeNdkXg0vllvo4dZnMta6bYuKSTL0SnUBlccmz40nRWzkTwE6n5LNexhmty9oFoNhLYrV7SP6s0KZpyuwk2h1bEhAwyHG_m4Vypt6Q-uJPsrvN0oAlqAbZVuwul-CUH12wiAm-KdNcVPvjyz6IcWtuxT6PX65mZRKh1dI4mO.jpeg",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/uploads/6rA7i992VgjsFk03ypvvh80wJeNdkXg0vllvo4dZnMta6bYuKSTL0SnUBlccmz40nRWzkTwE6n5LNexhmty9oFoNhLYrV7SP6s0KZpyuwk2h1bEhAwyHG_m4Vypt6Q-uJPsrvN0oAlqAbZVuwul-CUH12wiAm-KdNcVPvjyz6IcWtuxT6PX65mZRKh1dI4mO.jpeg",
+        "doc_type": "image",
+        "content_type": "flowchart",
+        "image_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064980/rag_figures/fig_eca1fead83f6.jpg",
+        "cloudinary_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064980/rag_figures/fig_eca1fead83f6.jpg",
+        "extraction_method": "cloudinary+vision_llm",
+        "width": 660,
+        "height": 646
+      },
+      "character_count": 439
+    },
+    {
+      "id": "chunk_0035",
+      "content": "### Visual Figure / Flowchart Description (6rA7i992VgjsFk03ypvvh80wJeNdkXg0vllvo4dZnMta6bYuKSTL0SnUBlccmz40nRWzkTwE6n5LNexhmty9oFoNhLYrV7SP6s0KZpyuwk2h1bEhAwyHG_m4Vypt6Q-uJPsrvN0oAlqAbZVuwul-CUH12wiAm-KdNcVPvjyz6IcWtuxT6PX65mZRKh1dI4mO.jpeg):\nThe image presents a table titled \"Accuracy Percentage\" that displays the accuracy percentages for various members, along with their FLOPs (Floating-Point Operations Per Second) and parameters. The table is structured as follows:",
+      "metadata": {
+        "source": "6rA7i992VgjsFk03ypvvh80wJeNdkXg0vllvo4dZnMta6bYuKSTL0SnUBlccmz40nRWzkTwE6n5LNexhmty9oFoNhLYrV7SP6s0KZpyuwk2h1bEhAwyHG_m4Vypt6Q-uJPsrvN0oAlqAbZVuwul-CUH12wiAm-KdNcVPvjyz6IcWtuxT6PX65mZRKh1dI4mO.jpeg",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/uploads/6rA7i992VgjsFk03ypvvh80wJeNdkXg0vllvo4dZnMta6bYuKSTL0SnUBlccmz40nRWzkTwE6n5LNexhmty9oFoNhLYrV7SP6s0KZpyuwk2h1bEhAwyHG_m4Vypt6Q-uJPsrvN0oAlqAbZVuwul-CUH12wiAm-KdNcVPvjyz6IcWtuxT6PX65mZRKh1dI4mO.jpeg",
+        "doc_type": "image",
+        "content_type": "flowchart",
+        "image_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064980/rag_figures/fig_eca1fead83f6.jpg",
+        "cloudinary_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064980/rag_figures/fig_eca1fead83f6.jpg",
+        "extraction_method": "cloudinary+vision_llm",
+        "width": 660,
+        "height": 646
+      },
+      "character_count": 472
+    },
+    {
+      "id": "chunk_0036",
+      "content": "| Member Name | FLOPs | Parameters | Accuracy |\n| --- | --- | --- | --- |\n| B0 | 0.6 | 5.3 | 77.1% |\n| B1 | 1.1 | 7.8 | 79.1% |\n| B2 | 1.8 | 9.2 | 80.1% |\n| B3 | 3.2 | 12.0 | 81.6% |\n| B4 | 5.3 | 19.0 | 82.7% |\n| B5 | 7.9 | 31.0 | 83.7% |\n| B6 | 11.8 | 43.0 | 84.4% |\n| B7 | 19.8 | 66.0 | 84.9% |\n\n**Key Takeaways:**\n\n* The table shows a positive correlation between FLOPs and accuracy, indicating that higher FLOPs result in higher accuracy.\n* The accuracy percentage increases as the number of parameters increases, suggesting that more complex models tend to perform better.\n* The highest accuracy is achieved by member B7, with an accuracy of 84.9% and 19.8 FLOPs.\n\n**Purpose:**",
+      "metadata": {
+        "source": "6rA7i992VgjsFk03ypvvh80wJeNdkXg0vllvo4dZnMta6bYuKSTL0SnUBlccmz40nRWzkTwE6n5LNexhmty9oFoNhLYrV7SP6s0KZpyuwk2h1bEhAwyHG_m4Vypt6Q-uJPsrvN0oAlqAbZVuwul-CUH12wiAm-KdNcVPvjyz6IcWtuxT6PX65mZRKh1dI4mO.jpeg",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/uploads/6rA7i992VgjsFk03ypvvh80wJeNdkXg0vllvo4dZnMta6bYuKSTL0SnUBlccmz40nRWzkTwE6n5LNexhmty9oFoNhLYrV7SP6s0KZpyuwk2h1bEhAwyHG_m4Vypt6Q-uJPsrvN0oAlqAbZVuwul-CUH12wiAm-KdNcVPvjyz6IcWtuxT6PX65mZRKh1dI4mO.jpeg",
+        "doc_type": "image",
+        "content_type": "flowchart",
+        "image_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064980/rag_figures/fig_eca1fead83f6.jpg",
+        "cloudinary_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064980/rag_figures/fig_eca1fead83f6.jpg",
+        "extraction_method": "cloudinary+vision_llm",
+        "width": 660,
+        "height": 646
+      },
+      "character_count": 682
+    },
+    {
+      "id": "chunk_0037",
+      "content": "**Purpose:**\n\nThe purpose of this table is to compare the performance of different models based on their FLOPs and parameters. It provides a clear visual representation of how these two factors affect accuracy, allowing for easy comparison and analysis of the data.",
+      "metadata": {
+        "source": "6rA7i992VgjsFk03ypvvh80wJeNdkXg0vllvo4dZnMta6bYuKSTL0SnUBlccmz40nRWzkTwE6n5LNexhmty9oFoNhLYrV7SP6s0KZpyuwk2h1bEhAwyHG_m4Vypt6Q-uJPsrvN0oAlqAbZVuwul-CUH12wiAm-KdNcVPvjyz6IcWtuxT6PX65mZRKh1dI4mO.jpeg",
+        "file_path": "/home/unthinkable-lap/Applied_Eval/data/uploads/6rA7i992VgjsFk03ypvvh80wJeNdkXg0vllvo4dZnMta6bYuKSTL0SnUBlccmz40nRWzkTwE6n5LNexhmty9oFoNhLYrV7SP6s0KZpyuwk2h1bEhAwyHG_m4Vypt6Q-uJPsrvN0oAlqAbZVuwul-CUH12wiAm-KdNcVPvjyz6IcWtuxT6PX65mZRKh1dI4mO.jpeg",
+        "doc_type": "image",
+        "content_type": "flowchart",
+        "image_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064980/rag_figures/fig_eca1fead83f6.jpg",
+        "cloudinary_url": "https://res.cloudinary.com/dbnwgxuvi/image/upload/v1792064980/rag_figures/fig_eca1fead83f6.jpg",
+        "extraction_method": "cloudinary+vision_llm",
+        "width": 660,
+        "height": 646
+      },
+      "character_count": 265
+    }
+  ]
+}

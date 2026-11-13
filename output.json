@@ -1,0 +1,14 @@
+{
+  "model": "gpt-4",
+  "chunks": [
+    {
+      "id": 1,
+      "text": "hello"
+    },
+    {
+      "id": 2,
+      "text": "world"
+    }
+  ],
+  "score": 0.95
+}

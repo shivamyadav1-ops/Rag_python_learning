@@ -1,0 +1,12 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "extraPaths": [
+    ".",
+    "src",
+    "evals"
+  ],
+  "typeCheckingMode": "basic",
+  "reportIncompatibleMethodOverride": "none",
+  "reportArgumentType": "none"
+}

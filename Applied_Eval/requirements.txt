@@ -1,0 +1,12 @@
+deepeval
+langchain
+langchain-text-splitters
+langchain-chroma
+langchain-openai
+chromadb
+openai
+sentence-transformers
+python-dotenv
+pymupdf
+streamlit
+cloudinary

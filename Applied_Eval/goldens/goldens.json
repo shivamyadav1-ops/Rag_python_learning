@@ -1,0 +1,102 @@
+[
+  {
+    "input": "What is a text embedding and how does it represent semantic meaning?",
+    "expected_output": "An embedding is a list of floating-point numbers (a numerical vector) that represents the semantic meaning of a piece of text. Embedding models position texts with similar meanings close together in vector space, allowing computers to compare conceptual relationships rather than relying solely on exact keyword matches.",
+    "source": "01_embeddings_and_vector_search.txt"
+  },
+  {
+    "input": "How many dimensions do OpenAI's text-embedding-3-small and text-embedding-3-large produce by default, and what is the trade-off of higher dimensions?",
+    "expected_output": "By default, text-embedding-3-small produces 1536 dimensions, whereas text-embedding-3-large produces 3072 dimensions. Higher dimensions capture more subtle semantic nuance, but they require greater computational storage and increase search latency and cost.",
+    "source": "01_embeddings_and_vector_search.txt"
+  },
+  {
+    "input": "What do cosine similarity scores of 1, 0, and negative values indicate when comparing vectors?",
+    "expected_output": "Cosine similarity measures the angle between two vectors regardless of their magnitude: a score of 1 indicates the vectors point in the exact same direction (maximum semantic alignment), 0 indicates orthogonality or unrelated meanings, and negative values mean they point in opposite directions.",
+    "source": "01_embeddings_and_vector_search.txt"
+  },
+  {
+    "input": "What distance metric does ChromaDB use by default, and how can you configure it to use cosine similarity?",
+    "expected_output": "ChromaDB uses squared L2 (Euclidean) distance by default rather than cosine similarity. To use cosine similarity, you must explicitly specify it in the collection metadata when creating the collection (for example, {'hnsw:space': 'cosine'}).",
+    "source": "01_embeddings_and_vector_search.txt"
+  },
+  {
+    "input": "What does HNSW stand for and how does it achieve fast approximate nearest neighbor search?",
+    "expected_output": "HNSW stands for Hierarchical Navigable Small World. It organizes vector data into a multi-layered graph where upper layers feature sparse connections allowing large skips across vector space, and lower layers contain dense connections for precise local search, trading a negligible fraction of accuracy for massive speed gains over brute-force search.",
+    "source": "01_embeddings_and_vector_search.txt"
+  },
+  {
+    "input": "Why is it critical to embed user queries using the exact same model that was used to embed the documents?",
+    "expected_output": "Different embedding models map language into completely distinct vector spaces with different coordinate systems and representations. If queries and documents are embedded with mismatched models, their vector coordinates cannot be meaningfully compared, rendering similarity metrics invalid.",
+    "source": "01_embeddings_and_vector_search.txt"
+  },
+  {
+    "input": "Why is document chunking necessary prior to embedding text for a RAG system?",
+    "expected_output": "First, embedding models have hard context-length input constraints preventing whole long documents from being processed at once. Second, compressing an entire multi-topic document into a single vector blurs diverse concepts together, whereas smaller chunks isolate coherent ideas that match targeted queries accurately.",
+    "source": "02_chunking_strategies.txt"
+  },
+  {
+    "input": "What purpose does chunk overlap serve in text splitting?",
+    "expected_output": "Chunk overlap ensures that consecutive chunks share a specified number of characters or tokens, preventing critical sentences, phrases, or context from being split in half across rigid boundary splits and ensuring continuity of meaning.",
+    "source": "02_chunking_strategies.txt"
+  },
+  {
+    "input": "In what unit is chunk size measured by default in LangChain's text splitters?",
+    "expected_output": "In LangChain text splitters (such as RecursiveCharacterTextSplitter), chunk size and chunk overlap are measured in raw character count by default, not token count.",
+    "source": "02_chunking_strategies.txt"
+  },
+  {
+    "input": "What is the priority order of separators used by LangChain's RecursiveCharacterTextSplitter?",
+    "expected_output": "The RecursiveCharacterTextSplitter attempts to split on separators in descending priority: first double newlines ('\\n\\n') to preserve paragraph integrity; if chunks exceed the maximum size, it falls back to single newlines ('\\n') for sentences, then spaces (' ') for words, and finally individual characters ('').",
+    "source": "02_chunking_strategies.txt"
+  },
+  {
+    "input": "What are the main trade-offs and disadvantages of semantic chunking compared to rule-based chunking?",
+    "expected_output": "Semantic chunking is significantly slower and more expensive because it computes embeddings continuously across sliding windows of text to detect topical shift boundaries, introducing substantial computational and API overhead during data ingestion.",
+    "source": "02_chunking_strategies.txt"
+  },
+  {
+    "input": "Why is component-level evaluation of the retriever and generator preferred over end-to-end evaluation alone?",
+    "expected_output": "Evaluating only the final generated answer creates ambiguity: when an answer is poor, it is impossible to diagnose whether the retriever failed to surface relevant context or the generator hallucinated and neglected good evidence. Component-level testing isolates the failure mode to the exact component requiring optimization.",
+    "source": "03_rag_evaluation_metrics.txt"
+  },
+  {
+    "input": "Why is mapping benchmark questions to specific chunk document IDs a brittle evaluation strategy?",
+    "expected_output": "Mapping questions to static chunk IDs is fragile because any modification to chunking strategy, chunk size, or overlap changes the chunk boundaries and invalidates the ID mappings, making the evaluation dataset obsolete whenever retrieval parameters are tuned.",
+    "source": "03_rag_evaluation_metrics.txt"
+  },
+  {
+    "input": "How does Contextual Recall evaluate a retriever, and how is its score computed by the judge?",
+    "expected_output": "Contextual Recall determines whether the retrieved context contains all facts necessary to produce the expected reference answer. An LLM judge decomposes the expected output into separate factual statements, verifies which statements are directly supported by the retrieved passages, and computes the score as the ratio of supported claims to total claims.",
+    "source": "03_rag_evaluation_metrics.txt"
+  },
+  {
+    "input": "What does Contextual Precision measure and why is rank awareness important?",
+    "expected_output": "Contextual Precision evaluates whether relevant passages are ranked higher than irrelevant ones in the retrieval context. It is rank-aware because generator models prioritize information presented early in the prompt context, so burying a relevant chunk below noisy irrelevant chunks degrades answer quality.",
+    "source": "03_rag_evaluation_metrics.txt"
+  },
+  {
+    "input": "Which parameters of DeepEval's LLMTestCase are required when evaluating a retriever alone?",
+    "expected_output": "Retriever evaluation requires 'input' (the user query), 'expected_output' (the gold standard reference answer), and 'retrieval_context' (the list of retrieved passage chunks); 'actual_output' is not required for standalone retriever metrics.",
+    "source": "03_rag_evaluation_metrics.txt"
+  },
+  {
+    "input": "What is the default threshold for DeepEval evaluation metrics, and how is test case success determined?",
+    "expected_output": "The default threshold for DeepEval metrics is 0.5. A test case passes a given metric if the evaluated score meets or exceeds this threshold value; otherwise, it is flagged as failed.",
+    "source": "03_rag_evaluation_metrics.txt"
+  },
+  {
+    "input": "How does a cross-encoder re-ranker improve the retrieval stage in a RAG pipeline?",
+    "expected_output": "A cross-encoder re-ranker refines candidate retrieval by first having a fast vector search fetch a larger pool of potential matches (for example, the top 20 chunks), and then scoring the query alongside each chunk jointly with deep attention to re-rank candidates and forward only the top-scoring chunks to the generator.",
+    "source": "03_rag_evaluation_metrics.txt"
+  },
+  {
+    "input": "If an experiment causes Contextual Recall to increase but Contextual Precision to drop, what does this indicate?",
+    "expected_output": "This indicates that the retriever is successfully capturing more relevant source information, but it is ordering the chunks poorly by burying key facts underneath irrelevant material—a pattern that specifically highlights the need for a re-ranking model.",
+    "source": "03_rag_evaluation_metrics.txt"
+  },
+  {
+    "input": "What is the recommended size for an initial golden evaluation dataset and what justifies this guidance?",
+    "expected_output": "Start with a compact, high-quality benchmark of approximately 20 to 50 curated questions and answers. Because LLM-as-a-judge evaluations make numerous LLM inferences per metric and question, smaller representative sets keep run times and API costs practical while providing clear directional signal.",
+    "source": "03_rag_evaluation_metrics.txt"
+  }
+]

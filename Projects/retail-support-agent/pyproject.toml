@@ -1,0 +1,26 @@
+[project]
+name = "retail-support-agent"
+version = "0.1.0"
+description = "Agentic AI support resolution system for retail: ingestion, hybrid retrieval, stateful agent, MCP tools."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Shivam Yadav" }]
+dynamic = ["dependencies"]
+
+[project.scripts]
+rsa = "rsa.cli:main"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+filterwarnings = ["ignore::DeprecationWarning"]

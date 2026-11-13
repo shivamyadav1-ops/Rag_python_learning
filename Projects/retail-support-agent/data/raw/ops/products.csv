@@ -1,0 +1,19 @@
+sku,name,category,unit_price,final_sale,warranty_months,synthetic
+SYN-SKU-1001,Ridgeline 45L Trekking Pack,outdoor_gear,189.0,False,24,True
+SYN-SKU-1002,"Alpine 3-Season Tent, 2 Person",outdoor_gear,329.0,False,24,True
+SYN-SKU-1003,Summit Down Sleeping Bag -5C,outdoor_gear,245.0,False,24,True
+SYN-SKU-1004,"Trailhead Trekking Poles, Pair",outdoor_gear,79.0,False,24,True
+SYN-SKU-2001,Harbor Waterproof Shell Jacket,apparel,219.0,False,12,True
+SYN-SKU-2002,Basecamp Merino Base Layer,apparel,68.0,False,12,True
+SYN-SKU-2003,Fieldstone Insulated Vest,apparel,134.0,False,12,True
+SYN-SKU-3001,Caldera Mid Hiking Boot,footwear,175.0,False,12,True
+SYN-SKU-3002,Riverbed Trail Runner,footwear,128.0,False,12,True
+SYN-SKU-4001,Pathfinder GPS Handheld,electronics,399.0,False,12,True
+SYN-SKU-4002,Beacon 400 Headlamp,electronics,64.0,False,12,True
+SYN-SKU-4003,Northstar Satellite Messenger,electronics,549.0,False,12,True
+SYN-SKU-4004,Tidewater Action Camera,electronics,289.0,False,12,True
+SYN-SKU-5001,"Trailmix Energy Bars, 12 Pack",food,28.0,False,0,True
+SYN-SKU-5002,Backcountry Freeze-Dried Meal Set,food,54.0,False,0,True
+SYN-SKU-6001,"Canister Stove Fuel, 230g",consumables,9.5,False,0,True
+SYN-SKU-6002,Insect Repellent 100ml,consumables,14.0,False,0,True
+SYN-SKU-7001,NorthBay Gift Card $100,gift_card,100.0,False,0,True

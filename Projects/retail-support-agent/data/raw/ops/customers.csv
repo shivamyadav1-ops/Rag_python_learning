@@ -1,0 +1,25 @@
+customer_id,display_name,email,tier,auth_token,synthetic
+SYN-CUST-0001,Avery Mercer (synthetic),syn-cust-0001@example.invalid,standard,syn_tok_9b9a5a8be27f7fe3,True
+SYN-CUST-0002,Rowan Oduya (synthetic),syn-cust-0002@example.invalid,standard,syn_tok_44a54f97ff851a95,True
+SYN-CUST-0003,Kendall Ванин (synthetic),syn-cust-0003@example.invalid,pro,syn_tok_0739516894cdcb50,True
+SYN-CUST-0004,Jamie Lindqvist (synthetic),syn-cust-0004@example.invalid,pro,syn_tok_2b0b70f2b1c27515,True
+SYN-CUST-0005,Casey Haugen (synthetic),syn-cust-0005@example.invalid,standard,syn_tok_32888dfcf00d627f,True
+SYN-CUST-0006,Jordan Haugen (synthetic),syn-cust-0006@example.invalid,standard,syn_tok_e265a6f0096a0077,True
+SYN-CUST-0007,Avery Oyelaran (synthetic),syn-cust-0007@example.invalid,pro,syn_tok_a89e305cae6ab2fe,True
+SYN-CUST-0008,Jamie Rahman (synthetic),syn-cust-0008@example.invalid,standard,syn_tok_73bdbb8a2a2fe3db,True
+SYN-CUST-0009,Quinn Oyelaran (synthetic),syn-cust-0009@example.invalid,standard,syn_tok_21b462f93db36b41,True
+SYN-CUST-0010,Parker Delgado (synthetic),syn-cust-0010@example.invalid,standard,syn_tok_62d6bff5a1c863b3,True
+SYN-CUST-0011,Morgan Haugen (synthetic),syn-cust-0011@example.invalid,standard,syn_tok_b11a8f9a53a91190,True
+SYN-CUST-0012,Emerson Oduya (synthetic),syn-cust-0012@example.invalid,standard,syn_tok_a3d93526abcd815a,True
+SYN-CUST-0013,Riley Oyelaran (synthetic),syn-cust-0013@example.invalid,standard,syn_tok_76ced4a8cb053f58,True
+SYN-CUST-0014,Kendall Oyelaran (synthetic),syn-cust-0014@example.invalid,pro,syn_tok_401a899c5742aff2,True
+SYN-CUST-0015,Quinn Haugen (synthetic),syn-cust-0015@example.invalid,standard,syn_tok_ab29bb88b7b71ceb,True
+SYN-CUST-0016,Jordan Ванин (synthetic),syn-cust-0016@example.invalid,member,syn_tok_f034a48ccc9b7745,True
+SYN-CUST-0017,Rowan Lindqvist (synthetic),syn-cust-0017@example.invalid,member,syn_tok_f45c8344a61a3106,True
+SYN-CUST-0018,Hayden Mercer (synthetic),syn-cust-0018@example.invalid,standard,syn_tok_37a20f1500ba999d,True
+SYN-CUST-0019,Casey Ванин (synthetic),syn-cust-0019@example.invalid,standard,syn_tok_64856befa5c0e131,True
+SYN-CUST-0020,Devon Haugen (synthetic),syn-cust-0020@example.invalid,member,syn_tok_7bc523c75c7cfb9f,True
+SYN-CUST-0021,Emerson Oduya (synthetic),syn-cust-0021@example.invalid,standard,syn_tok_b93a6035b728113c,True
+SYN-CUST-0022,Sasha Mercer (synthetic),syn-cust-0022@example.invalid,standard,syn_tok_b212ec32388af2d1,True
+SYN-CUST-0023,Logan Vance (synthetic),syn-cust-0023@example.invalid,member,syn_tok_311dd719d944a75e,True
+SYN-CUST-0024,Rowan Mercer (synthetic),syn-cust-0024@example.invalid,member,syn_tok_97e150b91a474b5b,True

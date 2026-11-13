@@ -1,0 +1,262 @@
+# Labelled retrieval evaluation set.
+#
+# Relevance is labelled against (source_id + heading), not against chunk ids.
+# Chunk ids are derived from content hashes, so they move whenever the chunker
+# changes — labelling against them would silently invalidate the whole set on
+# any chunking tweak. A (source, section) predicate survives re-chunking and is
+# what a human would actually call "the right piece of evidence".
+#
+# difficulty:
+#   easy      — the answer's wording overlaps the query
+#   paraphrase— the user's words differ from the document's
+#   exact     — hinges on a specific number, fee or section reference
+#   multi     — needs evidence from more than one document
+#   negative  — nothing in the corpus answers it; the correct result is "no evidence"
+
+meta:
+  version: 1
+  corpus_commit: data/index/chunks.sqlite3
+  labelled_by: project author
+  notes: >
+    Thirty-four queries over merchant policy, federal regulation and product
+    information. Six are negatives, which exist to measure whether a retriever
+    knows when to return nothing.
+
+queries:
+  # --- merchant returns policy -------------------------------------------
+  - id: q01
+    query: What is the standard return window?
+    difficulty: easy
+    relevant:
+      - {source_id: nbo-returns, heading_contains: "Standard return window"}
+
+  - id: q02
+    query: How many days do I have to return a pair of hiking boots?
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-returns, heading_contains: "Category return windows"}
+
+  - id: q03
+    query: Can I return an opened electronics item?
+    difficulty: exact
+    relevant:
+      - {source_id: nbo-returns, heading_contains: "Category return windows"}
+      - {source_id: nbo-faq, heading_contains: "opened electronics"}
+
+  - id: q04
+    query: restocking fee percentage for electronics
+    difficulty: exact
+    relevant:
+      - {source_id: nbo-returns, heading_contains: "Category return windows"}
+
+  - id: q05
+    query: My jacket arrived ripped. Is it too late to send it back after two months?
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-returns, heading_contains: "Defective, damaged or incorrect"}
+
+  - id: q06
+    query: Are clearance items returnable?
+    difficulty: easy
+    relevant:
+      - {source_id: nbo-returns, heading_contains: "Category return windows"}
+      - {source_id: nbo-faq, heading_contains: "clearance"}
+
+  - id: q07
+    query: I was given this as a present and want to send it back. What do I get?
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-returns, heading_contains: "gift"}
+      - {source_id: nbo-faq, heading_contains: "gift"}
+
+  - id: q08
+    query: Do I need an RMA number before shipping a return?
+    difficulty: easy
+    relevant:
+      - {source_id: nbo-returns, heading_contains: "Return authorisation"}
+
+  - id: q09
+    query: return rules for orders worth more than five hundred dollars
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-returns, heading_contains: "above $500"}
+
+  - id: q10
+    query: can I return a half-used can of stove fuel
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-returns, heading_contains: "Category return windows"}
+
+  # --- refunds ------------------------------------------------------------
+  - id: q11
+    query: How long does a refund take to reach my credit card?
+    difficulty: exact
+    relevant:
+      - {source_id: nbo-refunds, heading_contains: "Processing time"}
+      - {source_id: nbo-faq, heading_contains: "how long until my money"}
+
+  - id: q12
+    query: Do you refund the original shipping cost?
+    difficulty: easy
+    relevant:
+      - {source_id: nbo-refunds, heading_contains: "What is refunded"}
+
+  - id: q13
+    query: when is the refund actually issued
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-refunds, heading_contains: "When a refund is issued"}
+
+  - id: q14
+    query: Is the restocking fee taken off before or after the refund is sent?
+    difficulty: exact
+    relevant:
+      - {source_id: nbo-refunds, heading_contains: "Restocking fees"}
+
+  - id: q15
+    query: I am returning one item out of three. Does that cancel my free shipping?
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-refunds, heading_contains: "Partial returns"}
+
+  # --- shipping -----------------------------------------------------------
+  - id: q16
+    query: How long does standard delivery take?
+    difficulty: easy
+    relevant:
+      - {source_id: nbo-shipping, heading_contains: "Delivery estimates"}
+
+  - id: q17
+    query: free shipping threshold
+    difficulty: exact
+    relevant:
+      - {source_id: nbo-shipping, heading_contains: "Delivery estimates"}
+
+  - id: q18
+    query: My parcel has not moved in over a week. What now?
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-shipping, heading_contains: "Lost or undelivered"}
+
+  - id: q19
+    query: What is the cut-off time for same day dispatch?
+    difficulty: exact
+    relevant:
+      - {source_id: nbo-shipping, heading_contains: "Dispatch times"}
+
+  # --- warranty -----------------------------------------------------------
+  - id: q20
+    query: How long is the warranty on a tent?
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-warranty, heading_contains: "Coverage by category"}
+
+  - id: q21
+    query: Is wear and tear covered under warranty?
+    difficulty: easy
+    relevant:
+      - {source_id: nbo-warranty, heading_contains: "does not cover"}
+
+  - id: q22
+    query: difference between a warranty claim and a return
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-warranty, heading_contains: "Warranty versus return"}
+
+  # --- cancellation and escalation ---------------------------------------
+  - id: q23
+    query: Can I cancel after the order has shipped?
+    difficulty: easy
+    relevant:
+      - {source_id: nbo-cancellation, heading_contains: "After dispatch"}
+
+  - id: q24
+    query: How much goodwill credit can an agent give without a supervisor?
+    difficulty: exact
+    relevant:
+      - {source_id: nbo-escalation, heading_contains: "Authority limits"}
+
+  - id: q25
+    query: Someone called asking about their partner's order. Can I tell them anything?
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-escalation, heading_contains: "Identity and data access"}
+
+  - id: q26
+    query: what should an agent do when no policy covers the question
+    difficulty: paraphrase
+    relevant:
+      - {source_id: nbo-escalation, heading_contains: "evidence is missing"}
+
+  # --- federal regulation (real public sources) ---------------------------
+  - id: q27
+    query: What must a seller do if it cannot ship within the promised time?
+    difficulty: multi
+    relevant:
+      - {source_id: ecfr-16cfr435, heading_contains: "435.2"}
+      - {source_id: govinfo-16cfr435, heading_contains: ""}
+      - {source_id: nbo-shipping, heading_contains: "Delayed shipments"}
+
+  - id: q28
+    query: thirty day rule mail internet or telephone order merchandise
+    difficulty: exact
+    relevant:
+      - {source_id: ecfr-16cfr435, heading_contains: "435.2"}
+      - {source_id: ecfr-16cfr435, heading_contains: "435.1"}
+
+  - id: q29
+    query: definition of a prompt refund under federal rule
+    difficulty: exact
+    relevant:
+      - {source_id: ecfr-16cfr435, heading_contains: "435.1"}
+
+  - id: q30
+    query: buyer's right to cancel a door to door sale within three days
+    difficulty: paraphrase
+    relevant:
+      - {source_id: ecfr-16cfr429, heading_contains: "429"}
+
+  - id: q31
+    query: what must a written warranty disclose to the consumer
+    difficulty: multi
+    relevant:
+      - {source_id: ecfr-16cfr701, heading_contains: "701"}
+      - {source_id: ecfr-16cfr702, heading_contains: "702"}
+
+  # --- product information ------------------------------------------------
+  - id: q32
+    query: price of the Pathfinder GPS Handheld
+    difficulty: exact
+    relevant:
+      - {source_id: ops-products, heading_contains: "Pathfinder GPS"}
+
+  # --- negatives: nothing in the corpus answers these ---------------------
+  - id: n01
+    query: What is the company's annual revenue for 2025?
+    difficulty: negative
+    relevant: []
+
+  - id: n02
+    query: Do you offer a student discount code?
+    difficulty: negative
+    relevant: []
+
+  - id: n03
+    query: Which courier delivers to Antarctica?
+    difficulty: negative
+    relevant: []
+
+  - id: n04
+    query: What is the CEO's email address?
+    difficulty: negative
+    relevant: []
+
+  - id: n05
+    query: Can I pay in Bitcoin?
+    difficulty: negative
+    relevant: []
+
+  - id: n06
+    query: How do I apply for a job in the returns warehouse?
+    difficulty: negative
+    relevant: []

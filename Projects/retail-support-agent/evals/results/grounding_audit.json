@@ -1,0 +1,61 @@
+{
+  "cases_run": 7,
+  "claims_compared": 34,
+  "agreement_rate": 0.794,
+  "lexical_false_positive_rate": 0.059,
+  "lexical_false_negative_rate": 0.147,
+  "judge_failures": [
+    "s1_electronics_fee",
+    "s1_gift_return",
+    "s1_federal_delay",
+    "s2_eligible_with_fee",
+    "s2_apparel_still_open"
+  ],
+  "claims_without_judge_verdict": 0,
+  "false_positives": [
+    {
+      "case": "s2_window_closed_electronics",
+      "claim": "To make a claim, you would need your order number and photographs of the fault (Warranty Policy, section 4).",
+      "lexical_reason": "token overlap 0.40 < 0.42",
+      "llm_reason": "E6 states that a claim needs the order number and photographs of the fault."
+    },
+    {
+      "case": "s2_consumable_never_returnable",
+      "claim": "This applies regardless of how long it's been since delivery or whether the packaging is opened.",
+      "lexical_reason": "token overlap 0.33 < 0.42",
+      "llm_reason": "E1 lists consumables as Not returnable with no condition or return window (dashes), and E7 returns not_eligible despite only 4 days since delivery and unopened packaging, showing the bar applies regardless of those factors."
+    }
+  ],
+  "false_negatives": [
+    {
+      "case": "s1_damaged_window",
+      "claim": "This is set out in the NorthBay Outfitters Returns Policy, section 3 (\"Defective, damaged or incorrect items\").",
+      "lexical_reason": "token overlap 0.45 >= 0.42",
+      "llm_reason": "The evidence does not mention section 3 or the policy title; it is silent on section numbering."
+    },
+    {
+      "case": "s1_damaged_window",
+      "claim": "The standard 30-day return window in section 1 does not apply to damaged items; section 3's 90-day window governs instead.",
+      "lexical_reason": "every figure matches, overlap 0.33 >= 0.30",
+      "llm_reason": "The evidence does not label the damaged-items rule as section 3 or state that it governs over section 1; the override relationship is not explicitly stated."
+    },
+    {
+      "case": "s1_refund_timing",
+      "claim": "(NorthBay Outfitters Refunds and Processing Times \u2014 1.",
+      "lexical_reason": "every figure matches, overlap 0.33 >= 0.30",
+      "llm_reason": "The evidence does not state this."
+    },
+    {
+      "case": "s1_refund_timing",
+      "claim": "(NorthBay Outfitters Refunds and Processing Times \u2014 2.",
+      "lexical_reason": "every figure matches, overlap 0.33 >= 0.30",
+      "llm_reason": "The evidence does not state this."
+    },
+    {
+      "case": "s1_refund_timing",
+      "claim": "(NorthBay Outfitters Refunds and Processing Times \u2014 2.",
+      "lexical_reason": "every figure matches, overlap 0.33 >= 0.30",
+      "llm_reason": "The evidence does not state this."
+    }
+  ]
+}
