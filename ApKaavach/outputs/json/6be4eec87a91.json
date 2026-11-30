@@ -1,0 +1,1190 @@
+{
+  "image_id": "6be4eec87a91",
+  "metadata": {
+    "image_id": "6be4eec87a91",
+    "filename": "Screenshot_from_2026-11-23_17-25-07.png",
+    "image_format": "PNG",
+    "width": 1593,
+    "height": 1049,
+    "size_bytes": 226515
+  },
+  "routing": {
+    "requested_mode": "auto",
+    "run_detection": true,
+    "run_ocr": true,
+    "use_ocr_crops": true,
+    "ocr_target_labels": [
+      "document"
+    ],
+    "reason": "Detected text-bearing objects (document); routing to full-image + targeted-crop OCR."
+  },
+  "detections": [
+    {
+      "class_id": 6,
+      "label": "document",
+      "confidence": 0.7429,
+      "bbox": [
+        0,
+        43,
+        1579,
+        1017
+      ],
+      "associated_texts": [
+        "Web PenTest — Attack Surface & Vulnerability Dashboard",
+        "Updeted 14 Nev 2026",
+        "Updated 14 Nov 2026",
+        "Full engagement, start to finish — recon through exploitation",
+        "Attack Path",
+        "Recon & Scansing",
+        "Web App Vulnerabilidies",
+        "OWASP Tap 10",
+        "Recon & Scanning",
+        "Web App Vulnerabilities",
+        "OWASP Top 10",
+        "Attack path – the attadker's véew 2 uoneue tuprad tictaput tady ticic vtuc chay'd actall solk trough",
+        "Attack path — the attacker's view if someone targeted this target today, this is what they'd actually walk through",
+        "ry e be ei  m   cee y drey mo md to ree st téle. Te ere ed on e pra n ld i u as  undeme",
+        "Every node below carries its own CVSS - EPSS - CVE/KEV status directly — no need to cross-reference a separate table. Techniques are labeled on the graph and listed in full as text underneath.",
+        "2/3",
+        "6",
+        "3",
+        "3",
+        "2",
+        "Chake point",
+        "Choke point",
+        "Entry points",
+        "Entrypoints",
+        "Peths to crown jevels",
+        "Hoes to mest con je",
+        "Crown jewels reachable",
+        "Crown jewels reechable",
+        "End torend peths confirmed",
+        "Paths to crown jewels",
+        "End-to-end paths confirmed",
+        "Hops to nearest crown jewel",
+        "Attack-path graph - brsach painc .. pivat .. crowe jewel - cvssytipssykany an the nade, venei techaique oo the edge",
+        "Attack-path graph — breach point → pivot … crown jewel - CVSs/EPss/KEV on the node, MITRE technique on the edge",
+        "VPN portal",
+        "entry point",
+        "CVE-2024-3400 - 10.0/94% - KEV",
+        "T1133",
+        "Custoner PI DB",
+        "DMZ web server",
+        "Customer PII DB",
+        "crown jewel",
+        "crsan jewel",
+        "foothold — SQLi confirmed",
+        "T1133",
+        "T1133",
+        "11310",
+        "T300",
+        "T1210",
+        "T1005",
+        "Public web app",
+        "Adnin jump host / Am",
+        "entry point",
+        "Admin jump host / API",
+        "T1190",
+        "Werkstation",
+        "Workstation",
+        "CVE-2021-44228- 10.0/97%-KEV",
+        "T10Te",
+        "choke point",
+        "T1078",
+        "user host — weak lockout",
+        "0E-32H02-140 - 9.8/8h - HTY",
+        "CVE-2022-13889.8/93%KEV",
+        "T1210",
+        "T1or6",
+        "T1566",
+        "T1078",
+        "Domain cantroller",
+        "Domain controller",
+        "crown jewel",
+        "Eniail/hithing",
+        "Email /phishing",
+        "API service account",
+        "entry point",
+        "API service account",
+        "- T1110",
+        "JVT algrome anmepted",
+        "JWT alg:none accepted",
+        "DMARC p=none",
+        "Entry point",
+        "Crown jewel",
+        "Choke point",
+        "Pivot host / identity",
+        "MITRE ATT&CK technique ID"
+      ]
+    }
+  ],
+  "ocr_results": [
+    {
+      "text": "C",
+      "normalized_text": "C",
+      "confidence": 0.9163,
+      "bbox": [
+        1474,
+        20,
+        1508,
+        50
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "ke.kcbgroup.com",
+      "normalized_text": "ke.kcbgroup.com",
+      "confidence": 0.9867,
+      "bbox": [
+        45,
+        22,
+        187,
+        47
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "O",
+      "normalized_text": "O",
+      "confidence": 0.8803,
+      "bbox": [
+        1528,
+        25,
+        1556,
+        47
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Web PenTest — Attack Surface & Vulnerability Dashboard",
+      "normalized_text": "Web PenTest — Attack Surface & Vulnerability Dashboard",
+      "confidence": 0.9954,
+      "bbox": [
+        32,
+        115,
+        759,
+        147
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Updeted 14 Nev 2026",
+      "normalized_text": "Updeted 14 Nev 2026",
+      "confidence": 0.8908,
+      "bbox": [
+        391,
+        154,
+        513,
+        172
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Updated 14 Nov 2026",
+      "normalized_text": "Updated 14 Nov 2026",
+      "confidence": 1.0,
+      "bbox": [
+        397,
+        156,
+        514,
+        170
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Full engagement, start to finish — recon through exploitation",
+      "normalized_text": "Full engagement, start to finish — recon through exploitation",
+      "confidence": 0.9958,
+      "bbox": [
+        35,
+        157,
+        369,
+        171
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Attack Path",
+      "normalized_text": "Attack Path",
+      "confidence": 1.0,
+      "bbox": [
+        50,
+        204,
+        122,
+        222
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Recon & Scansing",
+      "normalized_text": "Recon & Scansing",
+      "confidence": 0.9345,
+      "bbox": [
+        144,
+        204,
+        244,
+        222
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Web App Vulnerabilidies",
+      "normalized_text": "Web App Vulnerabilidies",
+      "confidence": 0.8536,
+      "bbox": [
+        269,
+        204,
+        408,
+        222
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "OWASP Tap 10",
+      "normalized_text": "OWASP Tap 10",
+      "confidence": 0.9015,
+      "bbox": [
+        428,
+        204,
+        518,
+        222
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Recon & Scanning",
+      "normalized_text": "Recon & Scanning",
+      "confidence": 0.9998,
+      "bbox": [
+        145,
+        207,
+        245,
+        222
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Web App Vulnerabilities",
+      "normalized_text": "Web App Vulnerabilities",
+      "confidence": 1.0,
+      "bbox": [
+        270,
+        207,
+        405,
+        222
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "OWASP Top 10",
+      "normalized_text": "OWASP Top 10",
+      "confidence": 0.9999,
+      "bbox": [
+        430,
+        207,
+        516,
+        222
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Attack path – the attadker's véew 2 uoneue tuprad tictaput tady ticic vtuc chay'd actall solk trough",
+      "normalized_text": "Attack path – the attadker's véew 2 uoneue tuprad tictaput tady ticic vtuc chay'd actall solk trough",
+      "confidence": 0.749,
+      "bbox": [
+        52,
+        264,
+        672,
+        289
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Attack path — the attacker's view if someone targeted this target today, this is what they'd actually walk through",
+      "normalized_text": "Attack path — the attacker's view if someone targeted this target today, this is what they'd actually walk through",
+      "confidence": 0.9955,
+      "bbox": [
+        56,
+        269,
+        672,
+        287
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "ry e be ei  m   cee y drey mo md to ree st téle. Te ere ed on e pra n ld i u as  undeme",
+      "normalized_text": "ry e be ei m cee y drey mo md to ree st téle. Te ere ed on e pra n ld i u as undeme",
+      "confidence": 0.5476,
+      "bbox": [
+        50,
+        284,
+        998,
+        314
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Every node below carries its own CVSS - EPSS - CVE/KEV status directly — no need to cross-reference a separate table. Techniques are labeled on the graph and listed in full as text underneath.",
+      "normalized_text": "Every node below carries its own CVSS - EPSS - CVE/KEV status directly — no need to cross-reference a separate table. Techniques are labeled on the graph and listed in full as text underneath.",
+      "confidence": 0.9962,
+      "bbox": [
+        56,
+        294,
+        997,
+        307
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "2/3",
+      "normalized_text": "2/3",
+      "confidence": 0.9997,
+      "bbox": [
+        1054,
+        332,
+        1115,
+        368
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "6",
+      "normalized_text": "6",
+      "confidence": 1.0,
+      "bbox": [
+        316,
+        336,
+        336,
+        361
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "3",
+      "normalized_text": "3",
+      "confidence": 1.0,
+      "bbox": [
+        70,
+        339,
+        90,
+        361
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "3",
+      "normalized_text": "3",
+      "confidence": 1.0,
+      "bbox": [
+        563,
+        339,
+        582,
+        361
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "2",
+      "normalized_text": "2",
+      "confidence": 1.0,
+      "bbox": [
+        1304,
+        339,
+        1324,
+        361
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Chake point",
+      "normalized_text": "Chake point",
+      "confidence": 0.9735,
+      "bbox": [
+        809,
+        364,
+        879,
+        389
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Choke point",
+      "normalized_text": "Choke point",
+      "confidence": 1.0,
+      "bbox": [
+        809,
+        366,
+        878,
+        387
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Entry points",
+      "normalized_text": "Entry points",
+      "confidence": 0.9976,
+      "bbox": [
+        69,
+        369,
+        137,
+        386
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Entrypoints",
+      "normalized_text": "Entrypoints",
+      "confidence": 0.8964,
+      "bbox": [
+        70,
+        369,
+        134,
+        386
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Peths to crown jevels",
+      "normalized_text": "Peths to crown jevels",
+      "confidence": 0.9014,
+      "bbox": [
+        316,
+        369,
+        428,
+        386
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Hoes to mest con je",
+      "normalized_text": "Hoes to mest con je",
+      "confidence": 0.5606,
+      "bbox": [
+        563,
+        369,
+        709,
+        386
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Crown jewels reachable",
+      "normalized_text": "Crown jewels reachable",
+      "confidence": 0.9999,
+      "bbox": [
+        1058,
+        369,
+        1178,
+        383
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Crown jewels reechable",
+      "normalized_text": "Crown jewels reechable",
+      "confidence": 0.9175,
+      "bbox": [
+        1058,
+        369,
+        1180,
+        386
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "End torend peths confirmed",
+      "normalized_text": "End torend peths confirmed",
+      "confidence": 0.9287,
+      "bbox": [
+        1307,
+        369,
+        1449,
+        386
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Paths to crown jewels",
+      "normalized_text": "Paths to crown jewels",
+      "confidence": 0.9999,
+      "bbox": [
+        318,
+        370,
+        429,
+        384
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "End-to-end paths confirmed",
+      "normalized_text": "End-to-end paths confirmed",
+      "confidence": 1.0,
+      "bbox": [
+        1306,
+        370,
+        1448,
+        384
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Hops to nearest crown jewel",
+      "normalized_text": "Hops to nearest crown jewel",
+      "confidence": 0.9996,
+      "bbox": [
+        565,
+        371,
+        710,
+        384
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Attack-path graph - brsach painc .. pivat .. crowe jewel - cvssytipssykany an the nade, venei techaique oo the edge",
+      "normalized_text": "Attack-path graph - brsach painc .. pivat .. crowe jewel - cvssytipssykany an the nade, venei techaique oo the edge",
+      "confidence": 0.785,
+      "bbox": [
+        52,
+        456,
+        724,
+        473
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Attack-path graph — breach point → pivot … crown jewel - CVSs/EPss/KEV on the node, MITRE technique on the edge",
+      "normalized_text": "Attack-path graph — breach point → pivot … crown jewel - CVSs/EPss/KEV on the node, MITRE technique on the edge",
+      "confidence": 0.966,
+      "bbox": [
+        52,
+        457,
+        725,
+        474
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "VPN portal",
+      "normalized_text": "VPN portal",
+      "confidence": 0.9998,
+      "bbox": [
+        156,
+        545,
+        225,
+        563
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "entry point",
+      "normalized_text": "entry point",
+      "confidence": 1.0,
+      "bbox": [
+        160,
+        562,
+        220,
+        580
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "CVE-2024-3400 - 10.0/94% - KEV",
+      "normalized_text": "CVE-2024-3400 - 10.0/94% - KEV",
+      "confidence": 0.9119,
+      "bbox": [
+        111,
+        584,
+        278,
+        597
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "T1133",
+      "normalized_text": "T1133",
+      "confidence": 0.9996,
+      "bbox": [
+        338,
+        585,
+        385,
+        602
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Custoner PI DB",
+      "normalized_text": "Custoner PI DB",
+      "confidence": 0.9281,
+      "bbox": [
+        1324,
+        598,
+        1424,
+        623
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "DMZ web server",
+      "normalized_text": "DMZ web server",
+      "confidence": 1.0,
+      "bbox": [
+        556,
+        602,
+        653,
+        619
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Customer PII DB",
+      "normalized_text": "Customer PII DB",
+      "confidence": 0.9889,
+      "bbox": [
+        1327,
+        603,
+        1421,
+        617
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "crown jewel",
+      "normalized_text": "crown jewel",
+      "confidence": 0.9999,
+      "bbox": [
+        1341,
+        617,
+        1406,
+        637
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "crsan jewel",
+      "normalized_text": "crsan jewel",
+      "confidence": 0.7217,
+      "bbox": [
+        1342,
+        618,
+        1404,
+        635
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "foothold — SQLi confirmed",
+      "normalized_text": "foothold — SQLi confirmed",
+      "confidence": 0.9944,
+      "bbox": [
+        540,
+        619,
+        668,
+        633
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "T1133",
+      "normalized_text": "T1133",
+      "confidence": 0.9958,
+      "bbox": [
+        340,
+        649,
+        385,
+        664
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "T1133",
+      "normalized_text": "T1133",
+      "confidence": 0.9997,
+      "bbox": [
+        341,
+        660,
+        385,
+        674
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "11310",
+      "normalized_text": "11310",
+      "confidence": 0.6316,
+      "bbox": [
+        747,
+        663,
+        792,
+        695
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "T300",
+      "normalized_text": "T300",
+      "confidence": 0.592,
+      "bbox": [
+        1133,
+        668,
+        1172,
+        685
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "T1210",
+      "normalized_text": "T1210",
+      "confidence": 0.9972,
+      "bbox": [
+        748,
+        670,
+        792,
+        685
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "T1005",
+      "normalized_text": "T1005",
+      "confidence": 0.9997,
+      "bbox": [
+        1132,
+        670,
+        1175,
+        685
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Public web app",
+      "normalized_text": "Public web app",
+      "confidence": 1.0,
+      "bbox": [
+        145,
+        690,
+        234,
+        709
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Adnin jump host / Am",
+      "normalized_text": "Adnin jump host / Am",
+      "confidence": 0.8345,
+      "bbox": [
+        936,
+        705,
+        1070,
+        730
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "entry point",
+      "normalized_text": "entry point",
+      "confidence": 1.0,
+      "bbox": [
+        161,
+        708,
+        219,
+        725
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Admin jump host / API",
+      "normalized_text": "Admin jump host / API",
+      "confidence": 0.9869,
+      "bbox": [
+        940,
+        712,
+        1068,
+        729
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "T1190",
+      "normalized_text": "T1190",
+      "confidence": 0.9996,
+      "bbox": [
+        338,
+        721,
+        386,
+        736
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Werkstation",
+      "normalized_text": "Werkstation",
+      "confidence": 0.9314,
+      "bbox": [
+        565,
+        725,
+        640,
+        745
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Workstation",
+      "normalized_text": "Workstation",
+      "confidence": 1.0,
+      "bbox": [
+        567,
+        727,
+        641,
+        744
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "CVE-2021-44228- 10.0/97%-KEV",
+      "normalized_text": "CVE-2021-44228- 10.0/97%-KEV",
+      "confidence": 0.9124,
+      "bbox": [
+        110,
+        729,
+        281,
+        742
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "T10Te",
+      "normalized_text": "T10Te",
+      "confidence": 0.6445,
+      "bbox": [
+        747,
+        730,
+        792,
+        750
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "choke point",
+      "normalized_text": "choke point",
+      "confidence": 1.0,
+      "bbox": [
+        974,
+        730,
+        1034,
+        744
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "T1078",
+      "normalized_text": "T1078",
+      "confidence": 0.9995,
+      "bbox": [
+        747,
+        734,
+        792,
+        745
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "user host — weak lockout",
+      "normalized_text": "user host — weak lockout",
+      "confidence": 0.9892,
+      "bbox": [
+        543,
+        744,
+        664,
+        757
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "0E-32H02-140 - 9.8/8h - HTY",
+      "normalized_text": "0E-32H02-140 - 9.8/8h - HTY",
+      "confidence": 0.6749,
+      "bbox": [
+        923,
+        745,
+        1088,
+        770
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "CVE-2022-13889.8/93%KEV",
+      "normalized_text": "CVE-2022-13889.8/93%KEV",
+      "confidence": 0.9931,
+      "bbox": [
+        924,
+        749,
+        1086,
+        762
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "T1210",
+      "normalized_text": "T1210",
+      "confidence": 0.9994,
+      "bbox": [
+        1132,
+        768,
+        1176,
+        784
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "T1or6",
+      "normalized_text": "T1or6",
+      "confidence": 0.5581,
+      "bbox": [
+        749,
+        792,
+        789,
+        810
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "T1566",
+      "normalized_text": "T1566",
+      "confidence": 1.0,
+      "bbox": [
+        340,
+        794,
+        385,
+        809
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "T1078",
+      "normalized_text": "T1078",
+      "confidence": 0.9995,
+      "bbox": [
+        748,
+        795,
+        792,
+        809
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Domain cantroller",
+      "normalized_text": "Domain cantroller",
+      "confidence": 0.9236,
+      "bbox": [
+        1317,
+        795,
+        1429,
+        820
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Domain controller",
+      "normalized_text": "Domain controller",
+      "confidence": 1.0,
+      "bbox": [
+        1322,
+        800,
+        1426,
+        814
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "crown jewel",
+      "normalized_text": "crown jewel",
+      "confidence": 0.983,
+      "bbox": [
+        1343,
+        817,
+        1405,
+        831
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Eniail/hithing",
+      "normalized_text": "Eniail/hithing",
+      "confidence": 0.779,
+      "bbox": [
+        139,
+        832,
+        239,
+        857
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Email /phishing",
+      "normalized_text": "Email /phishing",
+      "confidence": 0.9859,
+      "bbox": [
+        143,
+        836,
+        236,
+        854
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "API service account",
+      "normalized_text": "API service account",
+      "confidence": 0.9292,
+      "bbox": [
+        543,
+        845,
+        662,
+        872
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "entry point",
+      "normalized_text": "entry point",
+      "confidence": 1.0,
+      "bbox": [
+        160,
+        853,
+        219,
+        870
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "API service account",
+      "normalized_text": "API service account",
+      "confidence": 0.986,
+      "bbox": [
+        549,
+        853,
+        661,
+        867
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "- T1110",
+      "normalized_text": "- T1110",
+      "confidence": 0.9256,
+      "bbox": [
+        338,
+        856,
+        386,
+        871
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "JVT algrome anmepted",
+      "normalized_text": "JVT algrome anmepted",
+      "confidence": 0.7645,
+      "bbox": [
+        550,
+        867,
+        657,
+        885
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "JWT alg:none accepted",
+      "normalized_text": "JWT alg:none accepted",
+      "confidence": 0.9857,
+      "bbox": [
+        550,
+        869,
+        659,
+        883
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "DMARC p=none",
+      "normalized_text": "DMARC p=none",
+      "confidence": 0.9991,
+      "bbox": [
+        154,
+        874,
+        225,
+        888
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Entry point",
+      "normalized_text": "Entry point",
+      "confidence": 0.9999,
+      "bbox": [
+        83,
+        967,
+        144,
+        987
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Crown jewel",
+      "normalized_text": "Crown jewel",
+      "confidence": 0.9981,
+      "bbox": [
+        392,
+        968,
+        454,
+        986
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Choke point",
+      "normalized_text": "Choke point",
+      "confidence": 1.0,
+      "bbox": [
+        301,
+        969,
+        362,
+        984
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "Pivot host / identity",
+      "normalized_text": "Pivot host / identity",
+      "confidence": 0.9627,
+      "bbox": [
+        175,
+        970,
+        267,
+        985
+      ],
+      "source": "crop:document"
+    },
+    {
+      "text": "MITRE ATT&CK technique ID",
+      "normalized_text": "MITRE ATT&CK technique ID",
+      "confidence": 0.9998,
+      "bbox": [
+        487,
+        970,
+        622,
+        984
+      ],
+      "source": "crop:document"
+    }
+  ],
+  "full_text": "C\nke.kcbgroup.com\nO\nWeb PenTest — Attack Surface & Vulnerability Dashboard\nUpdeted 14 Nev 2026\nUpdated 14 Nov 2026\nFull engagement, start to finish — recon through exploitation\nAttack Path\nRecon & Scansing\nWeb App Vulnerabilidies\nOWASP Tap 10\nRecon & Scanning\nWeb App Vulnerabilities\nOWASP Top 10\nAttack path – the attadker's véew 2 uoneue tuprad tictaput tady ticic vtuc chay'd actall solk trough\nAttack path — the attacker's view if someone targeted this target today, this is what they'd actually walk through\nry e be ei  m   cee y drey mo md to ree st téle. Te ere ed on e pra n ld i u as  undeme\nEvery node below carries its own CVSS - EPSS - CVE/KEV status directly — no need to cross-reference a separate table. Techniques are labeled on the graph and listed in full as text underneath.\n2/3\n6\n3\n3\n2\nChake point\nChoke point\nEntry points\nEntrypoints\nPeths to crown jevels\nHoes to mest con je\nCrown jewels reachable\nCrown jewels reechable\nEnd torend peths confirmed\nPaths to crown jewels\nEnd-to-end paths confirmed\nHops to nearest crown jewel\nAttack-path graph - brsach painc .. pivat .. crowe jewel - cvssytipssykany an the nade, venei techaique oo the edge\nAttack-path graph — breach point → pivot … crown jewel - CVSs/EPss/KEV on the node, MITRE technique on the edge\nVPN portal\nentry point\nCVE-2024-3400 - 10.0/94% - KEV\nT1133\nCustoner PI DB\nDMZ web server\nCustomer PII DB\ncrown jewel\ncrsan jewel\nfoothold — SQLi confirmed\nT1133\nT1133\n11310\nT300\nT1210\nT1005\nPublic web app\nAdnin jump host / Am\nentry point\nAdmin jump host / API\nT1190\nWerkstation\nWorkstation\nCVE-2021-44228- 10.0/97%-KEV\nT10Te\nchoke point\nT1078\nuser host — weak lockout\n0E-32H02-140 - 9.8/8h - HTY\nCVE-2022-13889.8/93%KEV\nT1210\nT1or6\nT1566\nT1078\nDomain cantroller\nDomain controller\ncrown jewel\nEniail/hithing\nEmail /phishing\nAPI service account\nentry point\nAPI service account\n- T1110\nJVT algrome anmepted\nJWT alg:none accepted\nDMARC p=none\nEntry point\nCrown jewel\nChoke point\nPivot host / identity\nMITRE ATT&CK technique ID",
+  "summary": {
+    "total_objects": 1,
+    "object_counts": {
+      "document": 1
+    },
+    "total_text_regions": 88,
+    "linked_text_count": 85
+  },
+  "annotated_image_url": "/api/v1/images/6be4eec87a91/annotated",
+  "processing_time_ms": 47332.97
+}

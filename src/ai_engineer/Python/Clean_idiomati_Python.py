@@ -124,7 +124,8 @@ tags = {"ai", "ml", "ai"}     # Duplicate 'ai' is automatically discarded -> {'a
 {"a", "b"} - {"b", "c"}       # Difference -> {'a'} (items in first but not second)
 
 # --- Dictionaries: Key-value mapping ---
-user = {"name": "Shivam", "role": "AI Eng"}
+from typing import Any
+user: dict[str, Any] = {"name": "Shivam", "role": "AI Eng"}
 user.get("age", 0)                        # Safe key access: returns default 0 instead of raising KeyError
 user.setdefault("skills", []).append("python")  # Sets default list if key is missing, then appends
 print(user)

@@ -1,0 +1,21 @@
+path: /home/unthinkable-lap/Rag_python_learning/ApKaavach/datasets/yolo_dataset
+train: train.txt
+val: val.txt
+test: test.txt
+
+nc: 14
+names:
+  0: number_plate
+  1: person
+  2: car
+  3: motorcycle
+  4: bus
+  5: truck
+  6: document
+  7: signboard
+  8: bottle
+  9: cell_phone
+  10: book
+  11: laptop
+  12: clock
+  13: tv

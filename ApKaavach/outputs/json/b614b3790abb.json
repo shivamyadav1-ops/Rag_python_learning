@@ -1,0 +1,74 @@
+{
+  "image_id": "b614b3790abb",
+  "metadata": {
+    "image_id": "b614b3790abb",
+    "filename": "vp_zenitsu_0025.jpg",
+    "image_format": "JPEG",
+    "width": 144,
+    "height": 36,
+    "size_bytes": 2217
+  },
+  "routing": {
+    "requested_mode": "auto",
+    "run_detection": true,
+    "run_ocr": true,
+    "use_ocr_crops": true,
+    "ocr_target_labels": [
+      "number_plate"
+    ],
+    "reason": "Detected text-bearing objects (number_plate); routing to full-image + targeted-crop OCR."
+  },
+  "detections": [
+    {
+      "class_id": 0,
+      "label": "number_plate",
+      "confidence": 0.5352,
+      "bbox": [
+        79,
+        20,
+        144,
+        36
+      ],
+      "associated_texts": [
+        "D.5258"
+      ]
+    }
+  ],
+  "ocr_results": [
+    {
+      "text": "MH.46.AD.5258",
+      "normalized_text": "MH.46.AD.5258",
+      "confidence": 1.0,
+      "bbox": [
+        0,
+        10,
+        142,
+        33
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "D.5258",
+      "normalized_text": "D.5258",
+      "confidence": 0.9588,
+      "bbox": [
+        79,
+        20,
+        144,
+        36
+      ],
+      "source": "crop:number_plate"
+    }
+  ],
+  "full_text": "MH.46.AD.5258\nD.5258",
+  "summary": {
+    "total_objects": 1,
+    "object_counts": {
+      "number_plate": 1
+    },
+    "total_text_regions": 2,
+    "linked_text_count": 1
+  },
+  "annotated_image_url": "/api/v1/images/b614b3790abb/annotated",
+  "processing_time_ms": 2366.5
+}

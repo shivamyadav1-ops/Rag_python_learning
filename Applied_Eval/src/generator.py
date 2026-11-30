@@ -60,6 +60,79 @@ def generate_answer(
     return content.strip()
 
 
+def build_user_content(question: str, chunks: list[str]) -> str:
+    context_block = "\n\n".join(chunks)
+    return f"Context:\n{context_block}\n\nQuestion: {question}"
+
+
+def stream_answer(
+    question: str,
+    context: list[str],
+    stats: dict,
+    model: str = MODEL,
+    temperature: float = 0.2,
+    max_tokens: int | None = None,
+):
+    """
+    Yields answer text deltas (for st.write_stream) and fills `stats` with:
+    ttft_s, generation_s, prompt_tokens, completion_tokens, usage_reported,
+    finish_reason, reasoning_text.
+    """
+    import time
+
+    start = time.perf_counter()
+    stats.update(ttft_s=None, usage_reported=False, prompt_tokens=None,
+                 completion_tokens=None, finish_reason=None, reasoning_text="")
+
+    if not context:
+        stats["generation_s"] = 0.0
+        yield "I don't have enough information to answer that question."
+        return
+
+    kwargs = dict(
+        model=model,
+        messages=[
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": build_user_content(question, context)},
+        ],
+        temperature=temperature,
+        stream=True,
+        stream_options={"include_usage": True},
+    )
+    if max_tokens:
+        kwargs["max_tokens"] = max_tokens
+
+    produced_content = False
+    reasoning_parts: list[str] = []
+    for chunk in client.chat.completions.create(**kwargs):
+        if getattr(chunk, "usage", None):
+            stats["prompt_tokens"] = chunk.usage.prompt_tokens
+            stats["completion_tokens"] = chunk.usage.completion_tokens
+            stats["usage_reported"] = True
+        if not chunk.choices:
+            continue
+        choice = chunk.choices[0]
+        if choice.finish_reason:
+            stats["finish_reason"] = choice.finish_reason
+        delta = choice.delta
+        reasoning = getattr(delta, "reasoning_content", None)
+        if reasoning:
+            reasoning_parts.append(reasoning)
+            if stats["ttft_s"] is None:
+                stats["ttft_s"] = time.perf_counter() - start
+        if delta.content:
+            if stats["ttft_s"] is None:
+                stats["ttft_s"] = time.perf_counter() - start
+            produced_content = True
+            yield delta.content
+
+    stats["reasoning_text"] = "".join(reasoning_parts)
+    if not produced_content and stats["reasoning_text"]:
+        # Some reasoning models only fill reasoning_content.
+        yield stats["reasoning_text"]
+    stats["generation_s"] = time.perf_counter() - start
+
+
 if __name__ == "__main__":
     q = "What is an embedding?"
     ctx = ["An embedding is a numerical vector representation of text that captures semantic meaning."]

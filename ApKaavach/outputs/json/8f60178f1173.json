@@ -1,0 +1,541 @@
+{
+  "image_id": "8f60178f1173",
+  "metadata": {
+    "image_id": "8f60178f1173",
+    "filename": "Bihar-Police-Complaint-dated-09-08-2019-against-Mob-Violence-1-2048.webp",
+    "image_format": "WEBP",
+    "width": 2048,
+    "height": 2650,
+    "size_bytes": 87616
+  },
+  "routing": {
+    "requested_mode": "auto",
+    "run_detection": true,
+    "run_ocr": true,
+    "use_ocr_crops": false,
+    "ocr_target_labels": [],
+    "reason": "Detected text-bearing objects (book); routing to full-image + targeted-crop OCR."
+  },
+  "detections": [
+    {
+      "class_id": 10,
+      "label": "book",
+      "confidence": 0.4271,
+      "bbox": [
+        168,
+        14,
+        1980,
+        2465
+      ],
+      "associated_texts": [
+        "To,",
+        "superintendent of Police",
+        "Katihar, Bihar",
+        "Sub: Seeking direction for F.I.R against Criminal",
+        "Trespass, Organized mob lynching & illegal",
+        "detention of Shri Om Prakash Poddar S/O Late Shri",
+        "(petitioner-in-person of",
+        "Deep Narayan Poddar,",
+        "High Courts and Supreme Court of India) by the",
+        "nexus of Police Station Kadwa & Mafia of Sonaili",
+        "dated 30.07.2019-reg.",
+        "Sir/Madam,",
+        "heeinel",
+        "1.That previous police complaints against the",
+        "accused Police and mafia of Sonaill have been",
+        "16.07.2011,",
+        "03-38-13",
+        "07.04.2011,",
+        "dated",
+        "led",
+        "29.09.2011,",
+        "31.12.2011,",
+        "08.2011,",
+        "3.2016, 17.05.2016 and 26.09,2017 through",
+        "91",
+        "il and by registered posts to SHO Kadwa",
+        "d sp Katihar.",
+        "2.That the main police accused are Mr, Yugal",
+        "Kishore Sinha, DSP, Katihar, HQ, Mr. Rajeev",
+        "Ranjan, Mr. Chandrika Prasad and Mr. Pankaj",
+        "Kumar DSP, Barsoi, and the main mafia accused",
+        "are Vishwanath Bubna, a Land mafia, Bihari",
+        "Lal Bubna, a Land mafia, Shyamaer Bubna, a",
+        "Land mafia and Banty Bubna, a petrol pump",
+        "owner at sonaili.",
+        "fe Mhe",
+        "Page 1 of 13",
+        "9-8-19"
+      ]
+    }
+  ],
+  "ocr_results": [
+    {
+      "text": "To,",
+      "normalized_text": "To,",
+      "confidence": 0.8669,
+      "bbox": [
+        439,
+        410,
+        517,
+        464
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "superintendent of Police",
+      "normalized_text": "superintendent of Police",
+      "confidence": 0.9999,
+      "bbox": [
+        439,
+        472,
+        972,
+        530
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Katihar, Bihar",
+      "normalized_text": "Katihar, Bihar",
+      "confidence": 0.9796,
+      "bbox": [
+        430,
+        530,
+        753,
+        596
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Sub: Seeking direction for F.I.R against Criminal",
+      "normalized_text": "Sub: Seeking direction for F.I.R against Criminal",
+      "confidence": 0.999,
+      "bbox": [
+        422,
+        712,
+        1539,
+        812
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Trespass, Organized mob lynching & illegal",
+      "normalized_text": "Trespass, Organized mob lynching & illegal",
+      "confidence": 0.9598,
+      "bbox": [
+        418,
+        762,
+        1543,
+        857
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "detention of Shri Om Prakash Poddar S/O Late Shri",
+      "normalized_text": "detention of Shri Om Prakash Poddar S/O Late Shri",
+      "confidence": 0.9873,
+      "bbox": [
+        422,
+        807,
+        1539,
+        903
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "(petitioner-in-person of",
+      "normalized_text": "(petitioner-in-person of",
+      "confidence": 0.9897,
+      "bbox": [
+        956,
+        857,
+        1547,
+        936
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Deep Narayan Poddar,",
+      "normalized_text": "Deep Narayan Poddar,",
+      "confidence": 0.9711,
+      "bbox": [
+        418,
+        878,
+        976,
+        944
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "High Courts and Supreme Court of India) by the",
+      "normalized_text": "High Courts and Supreme Court of India) by the",
+      "confidence": 0.994,
+      "bbox": [
+        418,
+        907,
+        1547,
+        990
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "nexus of Police Station Kadwa & Mafia of Sonaili",
+      "normalized_text": "nexus of Police Station Kadwa & Mafia of Sonaili",
+      "confidence": 0.9983,
+      "bbox": [
+        418,
+        952,
+        1547,
+        1039
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "dated 30.07.2019-reg.",
+      "normalized_text": "dated 30.07.2019-reg.",
+      "confidence": 0.9998,
+      "bbox": [
+        422,
+        1027,
+        902,
+        1081
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Sir/Madam,",
+      "normalized_text": "Sir/Madam,",
+      "confidence": 0.999,
+      "bbox": [
+        410,
+        1168,
+        650,
+        1234
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "heeinel",
+      "normalized_text": "heeinel",
+      "confidence": 0.7531,
+      "bbox": [
+        261,
+        1271,
+        468,
+        1412
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "1.That previous police complaints against the",
+      "normalized_text": "1.That previous police complaints against the",
+      "confidence": 0.9989,
+      "bbox": [
+        451,
+        1296,
+        1568,
+        1379
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "accused Police and mafia of Sonaill have been",
+      "normalized_text": "accused Police and mafia of Sonaill have been",
+      "confidence": 0.9948,
+      "bbox": [
+        496,
+        1350,
+        1572,
+        1429
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "16.07.2011,",
+      "normalized_text": "16.07.2011,",
+      "confidence": 0.9841,
+      "bbox": [
+        1283,
+        1395,
+        1572,
+        1458
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "03-38-13",
+      "normalized_text": "03-38-13",
+      "confidence": 0.716,
+      "bbox": [
+        265,
+        1404,
+        447,
+        1532
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "07.04.2011,",
+      "normalized_text": "07.04.2011,",
+      "confidence": 0.9549,
+      "bbox": [
+        943,
+        1416,
+        1200,
+        1462
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "dated",
+      "normalized_text": "dated",
+      "confidence": 1.0,
+      "bbox": [
+        720,
+        1424,
+        852,
+        1470
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "led",
+      "normalized_text": "led",
+      "confidence": 0.9949,
+      "bbox": [
+        554,
+        1433,
+        633,
+        1466
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "29.09.2011,",
+      "normalized_text": "29.09.2011,",
+      "confidence": 0.9808,
+      "bbox": [
+        890,
+        1453,
+        1171,
+        1520
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "31.12.2011,",
+      "normalized_text": "31.12.2011,",
+      "confidence": 0.9915,
+      "bbox": [
+        1299,
+        1458,
+        1564,
+        1503
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "08.2011,",
+      "normalized_text": "08.2011,",
+      "confidence": 0.9963,
+      "bbox": [
+        579,
+        1474,
+        774,
+        1520
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "3.2016, 17.05.2016 and 26.09,2017 through",
+      "normalized_text": "3.2016, 17.05.2016 and 26.09,2017 through",
+      "confidence": 0.9854,
+      "bbox": [
+        579,
+        1499,
+        1580,
+        1578
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "91",
+      "normalized_text": "91",
+      "confidence": 0.5297,
+      "bbox": [
+        302,
+        1511,
+        521,
+        1710
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "il and by registered posts to SHO Kadwa",
+      "normalized_text": "il and by registered posts to SHO Kadwa",
+      "confidence": 0.9737,
+      "bbox": [
+        563,
+        1553,
+        1585,
+        1627
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "d sp Katihar.",
+      "normalized_text": "d sp Katihar.",
+      "confidence": 0.9101,
+      "bbox": [
+        538,
+        1619,
+        865,
+        1681
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "2.That the main police accused are Mr, Yugal",
+      "normalized_text": "2.That the main police accused are Mr, Yugal",
+      "confidence": 0.9803,
+      "bbox": [
+        439,
+        1768,
+        1593,
+        1843
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Kishore Sinha, DSP, Katihar, HQ, Mr. Rajeev",
+      "normalized_text": "Kishore Sinha, DSP, Katihar, HQ, Mr. Rajeev",
+      "confidence": 0.9844,
+      "bbox": [
+        480,
+        1822,
+        1597,
+        1896
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Ranjan, Mr. Chandrika Prasad and Mr. Pankaj",
+      "normalized_text": "Ranjan, Mr. Chandrika Prasad and Mr. Pankaj",
+      "confidence": 0.9966,
+      "bbox": [
+        480,
+        1876,
+        1601,
+        1950
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Kumar DSP, Barsoi, and the main mafia accused",
+      "normalized_text": "Kumar DSP, Barsoi, and the main mafia accused",
+      "confidence": 0.9931,
+      "bbox": [
+        476,
+        1930,
+        1605,
+        2004
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "are Vishwanath Bubna, a Land mafia, Bihari",
+      "normalized_text": "are Vishwanath Bubna, a Land mafia, Bihari",
+      "confidence": 0.9924,
+      "bbox": [
+        476,
+        1988,
+        1605,
+        2058
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Lal Bubna, a Land mafia, Shyamaer Bubna, a",
+      "normalized_text": "Lal Bubna, a Land mafia, Shyamaer Bubna, a",
+      "confidence": 0.9783,
+      "bbox": [
+        476,
+        2045,
+        1609,
+        2116
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Land mafia and Banty Bubna, a petrol pump",
+      "normalized_text": "Land mafia and Banty Bubna, a petrol pump",
+      "confidence": 0.9869,
+      "bbox": [
+        472,
+        2095,
+        1618,
+        2178
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "owner at sonaili.",
+      "normalized_text": "owner at sonaili.",
+      "confidence": 0.9936,
+      "bbox": [
+        476,
+        2157,
+        914,
+        2232
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "fe Mhe",
+      "normalized_text": "fe Mhe",
+      "confidence": 0.5361,
+      "bbox": [
+        1233,
+        2273,
+        1560,
+        2460
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "Page 1 of 13",
+      "normalized_text": "Page 1 of 13",
+      "confidence": 0.9655,
+      "bbox": [
+        662,
+        2298,
+        1117,
+        2476
+      ],
+      "source": "full_image"
+    },
+    {
+      "text": "9-8-19",
+      "normalized_text": "9-8-19",
+      "confidence": 0.9998,
+      "bbox": [
+        1423,
+        2339,
+        1688,
+        2476
+      ],
+      "source": "full_image"
+    }
+  ],
+  "full_text": "To,\nsuperintendent of Police\nKatihar, Bihar\nSub: Seeking direction for F.I.R against Criminal\nTrespass, Organized mob lynching & illegal\ndetention of Shri Om Prakash Poddar S/O Late Shri\n(petitioner-in-person of\nDeep Narayan Poddar,\nHigh Courts and Supreme Court of India) by the\nnexus of Police Station Kadwa & Mafia of Sonaili\ndated 30.07.2019-reg.\nSir/Madam,\nheeinel\n1.That previous police complaints against the\naccused Police and mafia of Sonaill have been\n16.07.2011,\n03-38-13\n07.04.2011,\ndated\nled\n29.09.2011,\n31.12.2011,\n08.2011,\n3.2016, 17.05.2016 and 26.09,2017 through\n91\nil and by registered posts to SHO Kadwa\nd sp Katihar.\n2.That the main police accused are Mr, Yugal\nKishore Sinha, DSP, Katihar, HQ, Mr. Rajeev\nRanjan, Mr. Chandrika Prasad and Mr. Pankaj\nKumar DSP, Barsoi, and the main mafia accused\nare Vishwanath Bubna, a Land mafia, Bihari\nLal Bubna, a Land mafia, Shyamaer Bubna, a\nLand mafia and Banty Bubna, a petrol pump\nowner at sonaili.\nfe Mhe\nPage 1 of 13\n9-8-19",
+  "summary": {
+    "total_objects": 1,
+    "object_counts": {
+      "book": 1
+    },
+    "total_text_regions": 38,
+    "linked_text_count": 38
+  },
+  "annotated_image_url": "/api/v1/images/8f60178f1173/annotated",
+  "processing_time_ms": 11687.43
+}

@@ -122,7 +122,7 @@ def double(n: int) -> int:
 
 # Python does NOT enforce type hints at runtime: double("hello") runs and outputs "hellohello".
 # However, static type checkers (Pyright, Mypy) will flag this as a type violation:
-double("hello")   # pyright: Argument of type "str" is not assignable to "int"
+double("hello")  # type: ignore # Expected error: Argument of type "str" is not assignable to "int"
 
 
 # Project
